@@ -1,0 +1,3 @@
+OK   Free 96, 64, 128: Alloc(40) -> 64
+OK   Alloc(200) -> 0, memory is fragmented
+OK   After merge: Alloc(384) -> 96
