@@ -1,0 +1,15 @@
+trace Fibonacci OnInitialized
+audit Fibonacci OnInitialized
+trace Fibonacci OnStep 00000001 -> 00000003
+audit Fibonacci OnStep 00000001 -> 00000003
+trace Galois OnInitialized
+audit Galois OnInitialized
+trace Galois OnStep 00000001 -> D0000001
+audit Galois OnStep 00000001 -> D0000001
+Unadvise audit from Galois
+EnumConnections: Fibonacci=2 Galois=1
+trace Fibonacci OnStep 00000003 -> 00000006
+audit Fibonacci OnStep 00000003 -> 00000006
+trace Galois OnStep D0000001 -> B8000001
+PASS: LFSR events
+LAB3_EXIT=0
